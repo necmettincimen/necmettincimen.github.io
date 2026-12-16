@@ -1,55 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://necmettincimen.xyz/</loc>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://necmettincimen.xyz/#about</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://necmettincimen.xyz/#experience</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://necmettincimen.xyz/#repositories</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://necmettincimen.xyz/#contact</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://necmettincimen.xyz/404.html</loc>
-    <priority>0.1</priority>
-  </url>
-  <url>
-    <loc>https://blog-api-golang.necmettincimen.xyz/swagger/index.html</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://cms-api.necmettincimen.xyz/index.html</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://marvel-api.necmettincimen.xyz/index.html</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://marvel-java-app.necmettincimen.xyz/swagger-ui/index.html</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://nec-ocelot-gateway.necmettincimen.xyz/swagger/index.html</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://nec-sys-api.necmettincimen.xyz/swagger/index.html</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://task-manager.necmettincimen.xyz/</loc>
-    <priority>0.6</priority>
+    <loc>https://necmettincimen.github.io/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
