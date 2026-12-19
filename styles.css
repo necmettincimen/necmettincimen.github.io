@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --bg: #0B1023;
   --bg2: #111735;
   --line: rgba(255, 255, 255, .08);
@@ -31,6 +31,7 @@ a:hover { text-decoration: underline; }
 .nav nav a:hover { color: var(--head); text-decoration: none; }
 
 section { padding: 56px 24px; }
+section.wrap:not(.hero) { padding: 56px 24px; }
 h1 { color: var(--head); font-size: clamp(36px, 6vw, 56px); line-height: 1.1; margin: 0; }
 h2 { color: var(--head); font-size: 26px; margin: 0 0 20px; }
 h2::after { content: ""; display: block; width: 56px; height: 4px; border-radius: 2px; background: var(--grad); margin-top: 10px; }
@@ -71,7 +72,12 @@ h3 { color: var(--head); font-size: 18px; margin: 0 0 4px; }
 .repos { font-size: 14px; color: var(--muted); }
 .note { color: var(--muted); font-size: 14px; }
 
-.foot { color: var(--muted); font-size: 14px; padding: 32px 24px 48px; border-top: 1px solid var(--line); }
+.foot { color: var(--muted); font-size: 14px; padding: 28px 0 40px; border-top: 1px solid var(--line); margin-top: 16px; }
+.foot-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
+.foot-copy { margin: 0; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.foot-links a { color: var(--muted); }
+.foot-links a:hover { color: var(--head); text-decoration: none; }
 
 @media (max-width: 680px) {
   .hero { flex-direction: column; align-items: flex-start; gap: 28px; padding-top: 48px; }
@@ -79,6 +85,8 @@ h3 { color: var(--head); font-size: 18px; margin: 0 0 4px; }
   .avatar span { font-size: 44px; }
   .nav nav a { margin-left: 14px; font-size: 14px; }
   section { padding: 40px 20px; }
+  section.wrap:not(.hero) { padding: 40px 20px; }
+  .foot-in { flex-direction: column; align-items: flex-start; }
 }
 
 /* Blog */
