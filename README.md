@@ -1,6 +1,6 @@
 # necmettincimen.github.io
 
-Personal portfolio site of Necmettin Çimen, Senior Software Engineer (Full Stack · .NET, Node.js, React · AI agents & developer tooling).
+Personal portfolio site of Necmettin Çimen, Software Engineer (Full Stack · .NET, Node.js, React · AI developer tooling).
 
 **Live:** <https://necmettincimen.github.io/>
 
