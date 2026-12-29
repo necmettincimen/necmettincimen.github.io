@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marvel Universe — One Problem, Five Stacks, and What Changed With AI · Necmettin Cimen</title>
+  <meta name="description" content="I rebuilt the same Marvel browser in .NET, Java, Angular, Vue.js and React Native — before and after AI assistants. Notes on what AI speeds up, and what it doesn't.">
+  <meta name="author" content="Necmettin Cimen">
+  <meta name="theme-color" content="#0B1023">
+  <link rel="canonical" href="https://necmettincimen.github.io/blog/marvel-universe-multi-stack/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://necmettincimen.github.io/blog/marvel-universe-multi-stack/">
+  <meta property="og:title" content="Marvel Universe — One Problem, Five Stacks, and What Changed With AI · Necmettin Cimen">
+  <meta property="og:description" content="I rebuilt the same Marvel browser in .NET, Java, Angular, Vue.js and React Native — before and after AI assistants. Notes on what AI speeds up, and what it doesn't.">
+  <meta property="og:image" content="https://necmettincimen.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Marvel Universe — One Problem, Five Stacks, and What Changed With AI · Necmettin Cimen">
+  <meta name="twitter:description" content="I rebuilt the same Marvel browser in .NET, Java, Angular, Vue.js and React Native — before and after AI assistants. Notes on what AI speeds up, and what it doesn't.">
+  <meta name="twitter:image" content="https://necmettincimen.github.io/og.png">
+  <meta property="article:published_time" content="2026-12-29">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Marvel Universe — One Problem, Five Stacks, and What Changed With AI",
+  "description": "I rebuilt the same Marvel browser in .NET, Java, Angular, Vue.js and React Native — before and after AI assistants. Notes on what AI speeds up, and what it doesn't.",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://necmettincimen.github.io/blog/marvel-universe-multi-stack/",
+  "url": "https://necmettincimen.github.io/blog/marvel-universe-multi-stack/",
+  "image": "https://necmettincimen.github.io/og.png",
+  "wordCount": 900,
+  "keywords": [
+    "Marvel Universe",
+    ".NET",
+    "Java",
+    "Spring Boot",
+    "Angular",
+    "Vue.js",
+    "React Native",
+    "AI"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Necmettin Cimen",
+    "url": "https://necmettincimen.github.io/",
+    "sameAs": [
+      "https://github.com/necmettincimen",
+      "https://www.linkedin.com/in/necmettincimen/"
+    ]
+  }
+}
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a href="/" class="brand">NC</a>
+      <nav aria-label="Main">
+        <a href="/#projects">Projects</a>
+        <a href="/blog/">Blog</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+      <p class="back"><a href="/blog/">← Blog</a></p>
+      <h1>Marvel Universe — One Problem, Five Stacks, and What Changed With AI</h1>
+      <p class="post-meta">Necmettin Çimen · December 2026 · <time datetime="2026-12-29">December 29, 2026</time> · 5 min read</p>
+      <div class="post-body">
+
+<p>Marvel Universe started in 2021 with a simple question: what happens if I solve the <em>same</em> problem with every stack I want to learn? The problem never changed — browse Marvel characters, comics and stories, open a detail page, search, paginate. The implementations did. Five repositories later, the project is less a product and more a lab: a fixed target to compare languages and frameworks against, and later a way to see what AI actually changes in day-to-day development.</p>
+
+<h2>1. Repositories at a glance</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Repository</th>
+<th>Stack</th>
+<th>Started</th>
+<th>Live</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/necmettincimen/marvel-api" target="_blank" rel="noopener">marvel-api</a></td>
+<td>.NET / C# REST API wrapper (Swagger)</td>
+<td>2021</td>
+<td>—</td>
+</tr>
+<tr>
+<td><a href="https://github.com/necmettincimen/marvel-web" target="_blank" rel="noopener">marvel-web</a></td>
+<td>Angular, TypeScript, Bootstrap</td>
+<td>2021</td>
+<td><a href="https://necmettincimen.github.io/marvel-web/" target="_blank" rel="noopener">Demo</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/necmettincimen/marvel-app" target="_blank" rel="noopener">marvel-app</a></td>
+<td>React Native, Expo, React Navigation</td>
+<td>2021</td>
+<td><a href="https://snack.expo.dev/@necmettincimen/github.com-necmettincimen-marvelappreactnative" target="_blank" rel="noopener">Expo Snack</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/necmettincimen/marvel-java-spring-boot" target="_blank" rel="noopener">marvel-java-spring-boot</a></td>
+<td>Java, Spring Boot, H2, Maven</td>
+<td>2025</td>
+<td>—</td>
+</tr>
+<tr>
+<td><a href="https://github.com/necmettincimen/marvel-vuejs" target="_blank" rel="noopener">marvel-vuejs</a></td>
+<td>Vue.js 3, Vite</td>
+<td>2025</td>
+<td><a href="https://necmettincimen.github.io/marvel-vuejs/" target="_blank" rel="noopener">Demo</a></td>
+</tr>
+</tbody>
+</table></div>
+
+<h2>2. The same problem, five ways</h2>
+<p>Every version talks to the same public Marvel API and models the same three things: characters, comics and stories. The user flow is identical: list, search, open a detail page. Only the implementation changes.</p>
+<ul>
+<li><strong>Backend:</strong> <code>marvel-api</code> wraps the Marvel API in .NET with Swagger documentation. <code>marvel-java-spring-boot</code> solves the same task in Java with Spring Boot, Lombok and an H2 database.</li>
+<li><strong>Web:</strong> <code>marvel-web</code> uses Angular's opinionated structure — modules, services, dependency injection. <code>marvel-vuejs</code> rebuilds the same screens in Vue 3 with Vite and a more reactive, lighter structure.</li>
+<li><strong>Mobile:</strong> <code>marvel-app</code> takes the same domain to React Native with Expo and React Navigation.</li>
+</ul>
+<p>Because the requirements are fixed, the differences become visible. You notice how much boilerplate each stack asks for, how data fetching and routing are wired, how types help (or get in the way), and how much of the solution is really about the framework versus the problem itself.</p>
+
+<h2>3. Before AI (2021): the slow way was the point</h2>
+<p>When I started the first three repositories, I had no AI assistant in the editor. Learning a stack meant reading documentation, following tutorials, hitting errors and searching for them, then copying patterns that seemed to work. The Angular app, the .NET wrapper and the React Native app took weeks — most of the time went into setup, configuration and figuring out "the idiomatic way" to do things.</p>
+<p>The friction was the feature. I remember why a service is registered the way it is, why a component re-renders, what an observable does, because I broke those things and fixed them myself. Every unfamiliar API was a docs tab and a small experiment: read, try, break, fix. It was slow, but the knowledge stuck.</p>
+
+<h2>4. With AI (2025): the loop got shorter</h2>
+<p>In 2025 I came back to the same problem and added two more versions: the Java Spring Boot API and the Vue.js frontend. This time I had AI assistants in the loop — and later EVREN, my own open-source AI coding assistant built around human-in-the-loop approvals.</p>
+<p>What AI genuinely sped up:</p>
+<ul>
+<li>scaffolding a Spring Boot project with Maven, Lombok and H2;</li>
+<li>translating an API contract I already knew from .NET into Java idioms;</li>
+<li>explaining a stack trace in seconds instead of twenty minutes of searching;</li>
+<li>generating the Vite config, router and component skeleton for Vue, and a first pass of tests.</li>
+</ul>
+<p>The time from an empty folder to a working first version dropped from days to hours. But the work that mattered did not disappear:</p>
+<ul>
+<li>deciding the data model and where the API boundary sits;</li>
+<li>handling Marvel API rate limits, caching and keys properly;</li>
+<li>catching subtle mistakes in generated code;</li>
+<li>recognising when an abstraction is unnecessary.</li>
+</ul>
+<p>Those still needed a person who had built the same thing before. The new bottleneck became review: when code appears faster than you can read it, understanding is the scarce resource. I started treating AI output like a pull request from a very fast junior developer — run it, read it, test it, rewrite the parts that do not fit.</p>
+
+<h2>5. Same problem as a benchmark</h2>
+<p>Rebuilding the same flow across stacks is a fair way to evaluate AI too: same requirements, same API, same data. You see where the model writes idiomatic Java versus C# versus TypeScript, where it invents methods that do not exist, and where it only needs precise context to get things right. That is also why EVREN keeps a human approval step: the assistant can propose changes, but the developer stays responsible for the result.</p>
+
+<h2>6. What I take away</h2>
+<ul>
+<li>Learn the problem first. Frameworks are more interchangeable than they look.</li>
+<li>Try multiple solutions to the same problem — it separates essential complexity from accidental complexity.</li>
+<li>Use AI to remove friction, not understanding. The 2021 version of me needed the friction; the 2026 version uses AI to skip boilerplate and spend the time on architecture, edge cases and review.</li>
+</ul>
+
+<h2>7. Links</h2>
+<ul>
+<li>.NET API: <a href="https://github.com/necmettincimen/marvel-api" target="_blank" rel="noopener">github.com/necmettincimen/marvel-api</a></li>
+<li>Java Spring Boot API: <a href="https://github.com/necmettincimen/marvel-java-spring-boot" target="_blank" rel="noopener">github.com/necmettincimen/marvel-java-spring-boot</a></li>
+<li>Angular web app: <a href="https://github.com/necmettincimen/marvel-web" target="_blank" rel="noopener">github.com/necmettincimen/marvel-web</a> · <a href="https://necmettincimen.github.io/marvel-web/" target="_blank" rel="noopener">demo</a></li>
+<li>Vue.js explorer: <a href="https://github.com/necmettincimen/marvel-vuejs" target="_blank" rel="noopener">github.com/necmettincimen/marvel-vuejs</a> · <a href="https://necmettincimen.github.io/marvel-vuejs/" target="_blank" rel="noopener">demo</a></li>
+<li>React Native app: <a href="https://github.com/necmettincimen/marvel-app" target="_blank" rel="noopener">github.com/necmettincimen/marvel-app</a></li>
+</ul>
+
+      </div>
+      <p class="back"><a href="/blog/">← Blog</a></p>
+    </article>
+  </main>
+
+  <footer class="wrap foot">© <span id="y">2026</span> Necmettin Cimen</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
